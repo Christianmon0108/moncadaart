@@ -6,7 +6,12 @@
       "desc": "Un robot pequeño que dice lo que siente con dos pantallas: una en la cara y otra en el pecho.",
       "href": "Modelado/z-01/",
       "links": [],
-      "gallery": []
+      "gallery": [],
+      "comparador": {
+        "arcilla": "Modelado/z-01/img/arcilla.webp",
+        "final": "Modelado/z-01/img/vista-tres-cuartos.webp",
+        "texto": "Primero la forma, después el carácter. Desliza para ver a Z-01 pasar de la arcilla lisa a su carcasa blanca, la pintura naranja y dos pantallas encendidas."
+      }
     },
     {
       "title": "Fantasy Windmill",
@@ -14,7 +19,12 @@
       "desc": "Un molino de tejado torcido sobre una isla flotante, de día, al atardecer y de noche.",
       "href": "Modelado/fantasy-windmill/",
       "links": [],
-      "gallery": []
+      "gallery": [],
+      "comparador": {
+        "arcilla": "Modelado/fantasy-windmill/img/clay.webp",
+        "final": "Modelado/fantasy-windmill/img/studio-vertical.webp",
+        "texto": "Antes del color, todo es arcilla. Desliza sobre el molino para ver cómo la forma desnuda se llena de madera, piedra y teja."
+      }
     },
     {
       "title": "Fantasy Guitar House",
@@ -22,7 +32,12 @@
       "desc": "Una guitarra abandonada que se volvió hogar, con una abeja en el balcón.",
       "href": "Modelado/fantasy-guitar-house/",
       "links": [],
-      "gallery": []
+      "gallery": [],
+      "comparador": {
+        "arcilla": "Modelado/fantasy-guitar-house/img/arcilla.webp",
+        "final": "Modelado/fantasy-guitar-house/img/dia.webp",
+        "texto": "La guitarra ya estaba ahí, en silencio. Desliza para ver cómo la arcilla se vuelve madera, hojas y ventanas con luz."
+      }
     }
   ]
 }
