@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fantasy Guitar House · Visor 3D — MoncadaArt</title><link rel="icon" href="data:,">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;font:500 14px/1.4 "Poppins",sans-serif;color:#2a201a;background:#f0a064}#lienzo,#escena{position:fixed;inset:0;touch-action:none}canvas{display:block;touch-action:none}
+.aviso{position:fixed;inset:0;margin:0;display:grid;place-content:center;padding:24px;text-align:center;color:#fff;text-shadow:0 1px 8px #0009;pointer-events:none}.aviso[hidden]{display:none}
+nav{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);display:flex;flex-wrap:wrap;justify-content:center;gap:8px;width:max-content;max-width:calc(100% - 20px)}nav div{display:flex;gap:2px;padding:4px;background:#fffaf3;border-radius:999px;box-shadow:0 6px 20px #0003}
+button{font:inherit;min-height:42px;padding:6px 16px;color:inherit;background:none;border:0;border-radius:999px;cursor:pointer}button:hover{background:#f2e6d7}[data-luz][aria-pressed=true],[data-set][aria-pressed=true]{color:#fff;background:linear-gradient(135deg,#d9692a,#c25a17)}button:focus-visible{outline:3px solid #e8792e;outline-offset:1px}</style></head>
+<body data-modo="dia"><div id="escena"></div><p class="aviso" id="carga" role="status">Cargando el modelo…</p>
+<nav aria-label="Controles del visor"><div><button data-set="dia">Día</button><button data-set="atardecer">Atardecer</button><button data-set="noche">Noche</button></div><div><button id="girar">Girar</button><button id="centrar">Centrar</button></div></nav>
+<script>
+/* visor.js espera el modelo en base64 (window.FGH_GLB); aquí se descarga el .glb, que pesa menos */
+fetch("fantasy_guitar_house.glb").then(r=>{if(!r.ok)throw Error(r.status);return r.blob()}).then(b=>new Promise((ok,no)=>{const f=new FileReader();f.onload=()=>ok(f.result.split(",")[1]);f.onerror=no;f.readAsDataURL(b)})).then(b=>{window.FGH_GLB=b;const s=document.createElement("script");s.src="visor.js";document.body.append(s)}).catch(()=>{document.getElementById("carga").textContent="No se pudo cargar el modelo. Recarga la página."});
+</script>
+</body></html>
