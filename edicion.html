@@ -2975,6 +2975,163 @@
       }
 
     }
+    /* =====================================================
+       REELS VERTICALES
+       ===================================================== */
+
+    .reels { padding: 0 0 76px; }
+
+    .reels[hidden] { display: none; }
+
+    .reels-head {
+      display: grid;
+      grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+      gap: 18px 60px;
+      align-items: end;
+      margin-bottom: 34px;
+    }
+
+    .reels-head h2 {
+      margin: 0;
+      font-family: "DM Serif Display", serif;
+      font-size: clamp(46px, 5.2vw, 78px);
+      font-weight: 400;
+      line-height: .98;
+      letter-spacing: -1.2px;
+    }
+
+    .reels-head p {
+      max-width: 52ch;
+      margin: 0;
+      color: var(--text-soft);
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    .reels-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap: 44px 26px;
+      align-items: start;
+    }
+
+    .reel {
+      display: block;
+      width: 100%;
+      padding: 0;
+      color: var(--ink);
+      background: none;
+      border: 0;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .reel:focus-visible {
+      outline-offset: 8px;
+      border-radius: 30px;
+    }
+
+    .reel-marco {
+      position: relative;
+      display: block;
+      overflow: hidden;
+      aspect-ratio: 9 / 16;
+      background: var(--surface-2);
+      border-radius: 30px;
+      box-shadow: var(--shadow-hover);
+    }
+
+    .reel-marco img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      transition: transform .7s ease;
+    }
+
+    .reel:hover .reel-marco img { transform: scale(1.025); }
+
+    .reel-play {
+      position: absolute;
+      left: 16px;
+      bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 9px 17px;
+      color: #2a201a;
+      background: #fffaf3;
+      border-radius: 999px;
+      box-shadow: 0 4px 16px rgba(0,0,0,.24);
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
+    .reel-play svg {
+      width: 11px;
+      height: 13px;
+      fill: var(--orange);
+    }
+
+    .reel-tipo {
+      display: block;
+      margin: 20px 0 5px;
+      color: #b9530f;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+    }
+
+    html[data-theme="dark"] .reel-tipo { color: #f3a86f; }
+
+    .reel-titulo {
+      display: block;
+      font-family: "DM Serif Display", serif;
+      font-size: clamp(25px, 2.3vw, 34px);
+      line-height: 1.12;
+      text-wrap: balance;
+    }
+
+    .reel-desc {
+      display: block;
+      margin-top: 9px;
+      color: var(--text-soft);
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    /* Reproductor en formato vertical */
+
+    .modal.vertical .modal-box { width: min(860px, 94vw); }
+
+    .modal.vertical .modal-body {
+      grid-template-columns: auto minmax(0,1fr);
+    }
+
+    .modal.vertical video.shot {
+      width: auto;
+      max-width: 100%;
+      height: min(calc(90vh - 130px), 860px);
+      max-height: none;
+      aspect-ratio: 9 / 16;
+      margin: 0 auto;
+    }
+
+    @media (max-width:640px) {
+      .reels { padding-bottom: 54px; }
+      .reels-head { grid-template-columns: 1fr; margin-bottom: 24px; }
+      .reels-head p { font-size: 14px; }
+      .reels-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 28px 14px; }
+      .reel-marco { border-radius: 20px; }
+      .reel-play { left: 9px; bottom: 9px; padding: 6px 12px; font-size: 12px; }
+      .reel-tipo { margin-top: 13px; font-size: 9.5px; letter-spacing: .8px; }
+      .reel-titulo { font-size: 20px; }
+      .reel-desc { display: none; }
+      .modal.vertical .modal-body { grid-template-columns: minmax(0,1fr); }
+      .modal.vertical video.shot { height: min(calc(94vh - 190px), 660px); }
+    }
 
   </style>
 
@@ -3326,6 +3483,28 @@
 
       </div>
 
+
+    </section>
+
+
+    <!-- ===================================================
+         REELS VERTICALES
+         =================================================== -->
+
+    <section class="reels" id="reels" aria-labelledby="reelsTitulo" hidden>
+
+      <div class="reels-head">
+        <div>
+          <span class="section-kicker">Distrito Comercial 2·17</span>
+          <h2 id="reelsTitulo">Reels</h2>
+        </div>
+        <p>
+          Seis piezas verticales entre la grabación en obra, la animación y el 3D.
+          Elige una para verla completa, con sonido.
+        </p>
+      </div>
+
+      <div class="reels-grid" id="reelsGrid"></div>
 
     </section>
 
@@ -3805,6 +3984,8 @@
 
 
     let projects = [];
+
+    let lastFocus = null;
 
 
     /* =====================================================
@@ -4452,6 +4633,114 @@
 
 
     /* =====================================================
+       REELS VERTICALES
+       ===================================================== */
+
+    const isVertical =
+      project =>
+        project.formato === "vertical";
+
+
+    function renderReels() {
+
+      const reels =
+        projects.filter(isVertical);
+
+      const grid =
+        document.getElementById("reelsGrid");
+
+      document.getElementById("reels").hidden =
+        !reels.length;
+
+      grid.innerHTML = "";
+
+      reels.forEach(project => {
+
+        const button =
+          document.createElement("button");
+
+        button.className = "reel";
+        button.type = "button";
+        button.id = project.id;
+
+        button.setAttribute(
+          "aria-label",
+          `Reproducir: ${project.title}`
+        );
+
+        button.innerHTML = `
+          <span class="reel-marco">
+            <img
+              src="${escapeHTML(project.poster)}"
+              width="720"
+              height="1280"
+              alt=""
+              loading="lazy"
+              decoding="async"
+            >
+            <span class="reel-play">
+              <svg viewBox="0 0 11 13" aria-hidden="true"><path d="M0 0l11 6.5L0 13z"></path></svg>
+              ${escapeHTML(project.duracion)}
+            </span>
+          </span>
+          <span class="reel-tipo">${escapeHTML(project.categoria)}</span>
+          <span class="reel-titulo">${escapeHTML(project.title)}</span>
+          <span class="reel-desc">${escapeHTML(project.desc)}</span>
+        `;
+
+        button.addEventListener("click", () => {
+
+          openViewer(project);
+
+          /* Si el navegador no permite iniciar solo, quedan los controles */
+          MODAL_MEDIA
+            .querySelector("video")
+            .play()
+            .catch(() => {});
+
+        });
+
+        grid.appendChild(button);
+
+      });
+
+    }
+
+
+    /* Enlaces directos: edicion.html#navidad abre ese reel */
+
+    function openFromHash() {
+
+      const id =
+        decodeURIComponent(location.hash.slice(1));
+
+      const project =
+        id &&
+        projects.find(
+          item =>
+            item.id === id
+        );
+
+      if (!project) {
+        return;
+      }
+
+      document
+        .getElementById(id)
+        .scrollIntoView({ block: "center" });
+
+      openViewer(project);
+
+    }
+
+
+    window.addEventListener(
+      "hashchange",
+      openFromHash
+    );
+
+
+    /* =====================================================
        SEARCH
        ===================================================== */
 
@@ -4469,6 +4758,10 @@
       const filtered =
         projects.filter(
           project => {
+
+            if (!query) {
+              return !isVertical(project);
+            }
 
 
             const content =
@@ -4516,6 +4809,14 @@
     function openViewer(
       project
     ) {
+
+      lastFocus =
+        document.activeElement;
+
+      MODAL.classList.toggle(
+        "vertical",
+        isVertical(project)
+      );
 
       MODAL_TITLE.textContent =
         project.title ||
@@ -4647,6 +4948,11 @@
         video.playsInline =
           true;
 
+        if (project.poster) {
+          video.poster =
+            project.poster;
+        }
+
 
         MODAL_MEDIA.appendChild(
           video
@@ -4773,6 +5079,14 @@
 
     function closeViewer() {
 
+      if (
+        !MODAL.classList.contains(
+          "open"
+        )
+      ) {
+        return;
+      }
+
       MODAL
         .querySelectorAll(
           "video"
@@ -4803,6 +5117,12 @@
 
       document.body.style.overflow =
         "";
+
+      if (lastFocus) {
+        lastFocus.focus({
+          preventScroll: true
+        });
+      }
 
     }
 
@@ -4891,6 +5211,22 @@
             ? data.projects.map(
                 project => ({
 
+                  id:
+                    project.id ||
+                    "",
+
+                  formato:
+                    project.formato ||
+                    "",
+
+                  duracion:
+                    project.duracion ||
+                    "",
+
+                  poster:
+                    project.poster ||
+                    "",
+
                   title:
                     project.title ||
                     "Proyecto",
@@ -4929,6 +5265,10 @@
 
 
         applyFilter();
+
+        renderReels();
+
+        openFromHash();
 
       }
 

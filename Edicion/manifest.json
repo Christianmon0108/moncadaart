@@ -1,6 +1,91 @@
 {
   "projects": [
     {
+      "id": "pregunta-ingeniera-ep3",
+      "title": "Pregúntale a la ingeniera, episodio 3",
+      "categoria": "Entrevista + Motion Graphics",
+      "empresa": "Distrito Comercial 2·17",
+      "desc": "Entrevista en obra donde la pared se vuelve pizarrón: un plumón dibuja el terreno, la lluvia y la maquinaria mientras la ingeniera responde.",
+      "formato": "vertical",
+      "duracion": "0:46",
+      "cover": "Edicion/Reels/pregunta-ingeniera-ep3-h.webp",
+      "poster": "Edicion/Reels/pregunta-ingeniera-ep3.webp",
+      "gallery": [],
+      "video": "Edicion/Reels/pregunta-ingeniera-ep3.mp4",
+      "href": "edicion.html#pregunta-ingeniera-ep3"
+    },
+    {
+      "id": "navidad",
+      "title": "Reel de Navidad",
+      "categoria": "Reel",
+      "empresa": "Distrito Comercial 2·17",
+      "desc": "Saludo de diciembre grabado en el terreno, con tomas de dron de la obra, títulos animados, luces y esferas sobre la imagen.",
+      "formato": "vertical",
+      "duracion": "0:27",
+      "cover": "Edicion/Reels/navidad-h.webp",
+      "poster": "Edicion/Reels/navidad.webp",
+      "gallery": [],
+      "video": "Edicion/Reels/navidad.mp4",
+      "href": "edicion.html#navidad"
+    },
+    {
+      "id": "dos-regalos",
+      "title": "Dos regalos, tú eliges",
+      "categoria": "Motion Graphics",
+      "empresa": "Distrito Comercial 2·17",
+      "desc": "Un reloj navideño presenta dos regalos y cada uno abre una forma de compra. Arranque en 3D que continúa en animación 2D.",
+      "formato": "vertical",
+      "duracion": "0:42",
+      "cover": "Edicion/Reels/dos-regalos-h.webp",
+      "poster": "Edicion/Reels/dos-regalos.webp",
+      "gallery": [],
+      "video": "Edicion/Reels/dos-regalos.mp4",
+      "href": "edicion.html#dos-regalos"
+    },
+    {
+      "id": "compra-contado",
+      "title": "Compra de contado",
+      "categoria": "Motion Graphics",
+      "empresa": "Distrito Comercial 2·17",
+      "desc": "Un listón naranja recorre la pieza, arma el local paso a paso y termina envolviéndolo como regalo.",
+      "formato": "vertical",
+      "duracion": "0:47",
+      "cover": "Edicion/Reels/compra-contado-h.webp",
+      "poster": "Edicion/Reels/compra-contado.webp",
+      "gallery": [],
+      "video": "Edicion/Reels/compra-contado.mp4",
+      "href": "edicion.html#compra-contado"
+    },
+    {
+      "id": "compra-credito",
+      "title": "Compra a crédito",
+      "categoria": "Motion Graphics",
+      "empresa": "Distrito Comercial 2·17",
+      "desc": "El local se construye dentro de un aparador que cambia de color y de mensaje para explicar la compra a mensualidades.",
+      "formato": "vertical",
+      "duracion": "0:43",
+      "cover": "Edicion/Reels/compra-credito-h.webp",
+      "poster": "Edicion/Reels/compra-credito.webp",
+      "gallery": [],
+      "video": "Edicion/Reels/compra-credito.mp4",
+      "href": "edicion.html#compra-credito"
+    },
+    {
+      "id": "explicado-plumon",
+      "title": "Explicado con plumón",
+      "categoria": "Animación 2D",
+      "empresa": "Distrito Comercial 2·17",
+      "desc": "Un plumón dibuja en tiempo real un local y explica, trazo a trazo, las ideas detrás de la inversión.",
+      "formato": "vertical",
+      "duracion": "1:19",
+      "cover": "Edicion/Reels/explicado-plumon-h.webp",
+      "poster": "Edicion/Reels/explicado-plumon.webp",
+      "gallery": [],
+      "video": "Edicion/Reels/explicado-plumon.mp4",
+      "href": "edicion.html#explicado-plumon"
+    },
+
+    {
       "title": "Video Institucional — Chem Trend",
       "categoria": "Video Institucional",
       "empresa": "Chem Trend",
@@ -193,7 +278,7 @@
       "desc": "Prueba visual creada en Unreal Engine 5 explorando iluminación, movimiento de cámara, atmósfera ambiental y flujo de trabajo cinematográfico.",
       "cover": "Edicion/Pueblo_Chino/PC.png",
       "gallery": [],
-      "video": "Edicion/Pueblo_Chino/Puebo_C.mp4"
+      "video": "Edicion/Pueblo_Chino/Pueblo_C.mp4"
     },
     {
       "title": "La Espada en la Roca — Iluminación y Render Final",
