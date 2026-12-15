@@ -63,7 +63,9 @@
     i.height = vertical(o) ? 1280 : 720;
     i.src = o.poster;
     m.append(i);
-    r.append(el('span', 'nombre', corto(o)), el('span', 'quien', ficha(o)));
+    const quien = el('span', 'quien');
+    quien.append(...[o.empresa, o.categoria].filter(Boolean).map(t => el('span', '', t)));
+    r.append(el('span', 'nombre', corto(o)), quien);
     if (o.duracion) r.append(el('span', 'reproducir'));
     b.append(m, r);
     b.addEventListener('click', () => abrir(o, visibles, b));
