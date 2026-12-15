@@ -1,0 +1,141 @@
+/* MoncadaArt · Edición — se apoya en Modelado/modelado.css y añade lo propio del video */
+video{border-radius:0;box-shadow:none}
+
+/* Apertura: cuatro piezas completas, misma altura, cada una en su formato */
+.apertura{padding:100px 0 0}
+.apertura-texto{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px clamp(28px,4vw,64px);align-items:end;margin-bottom:30px}
+.apertura h1{font-size:clamp(60px,7vw,124px);line-height:.92;letter-spacing:-2px}
+.apertura .texto{max-width:50ch;padding-bottom:4px}
+/* La altura es común: ancho = H(16/9 + 9/16 + 8/9) + separaciones */
+.escena{--g:16px;display:grid;grid-template-columns:calc((100% - 1.1111*var(--g))*.55054) calc((100% - 1.1111*var(--g))*.17419) minmax(0,1fr);gap:var(--g)}
+.par{display:grid;gap:var(--g);align-content:space-between}
+.toma{position:relative;display:block;width:100%;padding:0;overflow:hidden;color:#fff5e7;background:#12110f;border:0;border-radius:24px;box-shadow:var(--shadow-hover);text-align:left;cursor:pointer;aspect-ratio:16/9}
+.toma.alta{aspect-ratio:9/16}
+.toma img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+.toma:hover img{transform:scale(1.025)}
+.toma .pie{position:absolute;inset:auto 0 0;display:flex;align-items:center;gap:12px;padding:56px 16px 14px;background:linear-gradient(to top,rgba(10,9,8,.86),transparent);font-size:13px;font-weight:500;line-height:1.35}
+.toma .ver{flex:none;display:grid;place-items:center;width:42px;aspect-ratio:1;background:linear-gradient(135deg,#ee8d46,#df6e25);border-radius:50%;box-shadow:0 8px 24px rgba(0,0,0,.35);transition:transform .25s ease}
+.ver::after{content:"";width:28%;aspect-ratio:.86;margin-left:8%;background:#fff;clip-path:polygon(0 0,100% 50%,0 100%)}
+.toma:hover .ver{transform:scale(1.07)}
+.principal .pie{gap:18px;padding:90px 28px 24px;font-size:14px;font-weight:400}
+.principal .pie b{display:block;font:400 clamp(28px,3vw,50px)/1.04 var(--serif)}
+.principal .ver{width:clamp(58px,5.2vw,82px)}
+
+/* Galería */
+.galeria{scroll-margin-top:16px}
+.cabeza{display:flex;align-items:end;justify-content:space-between;gap:20px 40px;margin-bottom:14px}
+.cabeza h2{font-size:clamp(42px,4.6vw,80px);line-height:1;letter-spacing:-1px}
+.buscar{flex:0 1 420px;display:flex;align-items:center;gap:10px;height:50px;padding:0 20px;color:var(--text-soft);background:var(--surface);border:1px solid var(--border);border-radius:999px}
+.buscar:focus-within{border-color:var(--orange)}
+.buscar svg{flex:none}
+.buscar input{width:100%;min-width:0;color:var(--ink);background:none;border:0;outline:0;font-size:16px}
+.barra{position:sticky;z-index:10;top:0;padding:10px 0}
+.barra.fija{background:var(--page-bg);box-shadow:0 0 0 100vmax var(--page-bg),0 1px 0 100vmax var(--border);clip-path:inset(0 -100vmax -1px)}
+.filtros{display:flex;flex-wrap:wrap;gap:8px}
+.filtros button,.vacio button{flex:none;min-height:44px;padding:8px 17px;color:var(--ink);background:var(--surface-2);border:1px solid var(--border);border-radius:999px;font-size:14px;font-weight:500;cursor:pointer;transition:border-color .2s ease}
+.filtros button:hover,.vacio button:hover{border-color:var(--orange)}
+.filtros span{margin-left:6px;color:var(--text-soft);font-size:12px}
+.filtros button[aria-pressed=true]{color:#fff;background:#b9530f;border-color:transparent}
+.filtros button[aria-pressed=true] span{color:#fff}
+.cuenta-total{margin:8px 0 0;color:var(--text-soft);font-size:14px}
+.muro{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:18px;row-gap:clamp(40px,3.8vw,62px);margin-top:26px}
+.bloque{grid-column:span var(--c,12);display:grid;grid-template-columns:subgrid;gap:26px 18px;align-content:start;align-items:start}
+.bloque h3{grid-column:1/-1;margin-bottom:-8px;font-size:clamp(25px,2.1vw,34px);line-height:1.15}
+.pieza{grid-column:span var(--h,4);display:block;width:100%;padding:0;color:var(--ink);background:none;border:0;text-align:left;cursor:pointer}
+.pieza.vertical{grid-column:span 2}
+.pieza:focus-visible{outline-offset:6px;border-radius:20px}
+.pieza .marco{position:relative;display:block;overflow:hidden;aspect-ratio:16/9;background:var(--surface-2);border-radius:20px;box-shadow:var(--shadow)}
+.pieza.vertical .marco{aspect-ratio:9/16}
+.pieza .marco img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+.pieza:hover .marco{box-shadow:var(--shadow-hover)}
+.pieza:hover .marco img{transform:scale(1.025)}
+.pieza .rotulo{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 10px;align-items:start;margin-top:12px}
+.pieza .reproducir{display:grid;place-items:center;width:28px;aspect-ratio:1;grid-row:1/3;grid-column:2;background:#d9692a;border-radius:50%;transition:transform .25s ease}
+.pieza .reproducir::after{content:"";width:8px;height:10px;margin-left:2px;background:#fff;clip-path:polygon(0 0,100% 50%,0 100%)}
+.pieza:hover .reproducir{transform:scale(1.12)}
+.pieza .nombre{font-size:16px;font-weight:600;line-height:1.35;text-wrap:balance}
+.pieza .quien{grid-column:1;color:var(--text-soft);font-size:13px;line-height:1.45}
+.pieza .quien span+span::before{content:" · "}
+/* Vertical: el título usa todo el ancho; cliente y categoría van en su propia línea */
+.pieza.vertical .rotulo{gap:1px 8px}
+.pieza.vertical .nombre{grid-column:1/-1;margin-bottom:4px;font-size:clamp(16px,1.22vw,19px);line-height:1.3}
+.pieza.vertical .quien{display:contents}
+.pieza.vertical .quien span{grid-column:1;color:var(--text-soft);font-size:13px;line-height:1.45}
+.pieza.vertical .quien span:first-child{grid-column:1/-1}
+.pieza.vertical .quien span+span::before{content:none}
+.pieza.vertical .reproducir{grid-row:3}
+.vacio{grid-column:1/-1;margin:40px 0;color:var(--text-soft);text-align:center}
+.vacio button{display:block;margin:18px auto 0}
+
+/* Proceso */
+.proceso .tarjeta{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+.pasos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.pasos img{width:100%;border-radius:16px}
+
+/* Vista del proyecto */
+dialog.sala{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;overflow:hidden;color:#fff5e7;background:#0f0d0b}
+dialog.sala[open]{display:grid;grid-template-columns:minmax(0,1fr) minmax(270px,340px);gap:clamp(24px,3vw,56px);align-items:center;padding:28px clamp(24px,3.4vw,64px)}
+.sala .pantalla{display:grid;place-items:center;min-width:0;height:calc(100dvh - 56px)}
+.sala video,.sala iframe,.sala .pantalla img{display:block;width:min(100%,calc((100dvh - 56px)*16/9));height:auto;aspect-ratio:16/9;border:0;border-radius:18px;background:#000;object-fit:contain}
+.sala.vertical video,.sala.vertical iframe{width:min(100%,calc((100dvh - 56px)*9/16));aspect-ratio:9/16}
+.sala .kicker{color:#f3a86f}
+.sala h2{font-size:clamp(28px,2.5vw,40px);line-height:1.1}
+.sala .texto{margin-top:16px;color:#d8ccbf;font-size:15px}
+.sala nav{display:flex;align-items:center;gap:10px;margin-top:28px;font-size:14px}
+.sala nav[hidden]{display:none}
+.sala button{width:48px;height:48px;color:#2a201a;background:#fffaf3;border:0;border-radius:50%;font-size:19px;cursor:pointer}
+.sala .cerrar{position:absolute;right:20px;top:20px}
+
+@media(max-width:1199px){
+  .muro{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .bloque{--c:6!important}
+  .pieza{grid-column:span 3}
+  .pieza.grande{grid-column:1/-1}
+  .proceso .tarjeta{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:900px){
+  .apertura-texto{grid-template-columns:minmax(0,1fr)}
+  .apertura-texto .btn{justify-self:start}
+  .escena{grid-template-columns:calc((100% - .1111*var(--g))*.38756) minmax(0,1fr)}
+  .principal{grid-column:1/-1}
+  .cabeza{display:block}
+  .buscar{margin-top:18px}
+  dialog.sala[open]{display:block;overflow-y:auto;padding:74px 16px 30px}
+  .sala .pantalla{height:auto}
+  .sala video,.sala iframe,.sala .pantalla img{width:100%}
+  .sala.vertical video,.sala.vertical iframe{width:min(100%,calc((100dvh - 210px)*9/16))}
+  .sala .datos{max-width:560px;margin:20px auto 0}
+  .sala .cerrar{position:fixed;right:14px;top:14px;z-index:2}
+}
+@media(max-width:640px){
+  .apertura{padding-top:88px}
+  .apertura h1{font-size:clamp(58px,17vw,80px)}
+  .apertura-texto{gap:12px;margin-bottom:20px}
+  .apertura .texto{font-size:15px;line-height:1.6}
+  .escena{--g:10px}
+  .toma{border-radius:18px}
+  .toma .pie{gap:9px;padding:34px 10px 10px;font-size:12px}
+  .toma .ver{width:34px}
+  .principal .pie{gap:12px;padding:40px 13px 12px;font-size:13px}
+  .principal .pie b{display:none}
+  .principal .ver{width:48px}
+  .barra{padding:8px 0}
+  .filtros{flex-wrap:nowrap;overflow-x:auto;margin:0 -15px;padding:2px 15px;scrollbar-width:none}
+  .muro{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:13px}
+  .bloque{--c:2!important;gap:22px 13px}
+  .pieza{grid-column:1/-1}
+  .pieza.vertical{grid-column:span 1}
+  /* Última vertical sin pareja: ficha a todo el ancho, portada completa y datos al lado */
+  .pieza.vertical.sola{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;align-items:center;padding:12px;background:var(--surface);border:1px solid var(--border);border-radius:24px}
+  .sola .marco{box-shadow:none}
+  .pieza.vertical.sola .rotulo{margin:0}
+  .pieza.vertical.sola .nombre{font:400 24px/1.14 var(--serif)}
+  .pieza.vertical.sola .reproducir{grid-row:4;grid-column:1;width:46px;margin-top:14px}
+  .sola .reproducir::after{width:13px;height:16px}
+  .pieza .marco{border-radius:16px}
+  .pieza .rotulo{margin-top:9px;column-gap:6px}
+  .pieza .nombre{font-size:16px}
+  .pieza.vertical:not(.sola) .nombre{font-size:15px}
+  .pieza:not(.sola) .reproducir{width:26px}
+  .pasos{grid-template-columns:1fr 1fr}
+}
