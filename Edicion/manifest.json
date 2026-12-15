@@ -84,156 +84,232 @@
       "video": "Edicion/Reels/explicado-plumon.mp4",
       "href": "edicion.html#explicado-plumon"
     },
-
     {
+      "id": "chem-trend-institucional",
       "title": "Video Institucional — Chem Trend",
       "categoria": "Video Institucional",
       "empresa": "Chem Trend",
       "desc": "Producción audiovisual realizada con empleados de Chem Trend, participando en la grabación y edición para comunicar mensajes relacionados con la empresa.",
       "cover": "",
       "gallery": [],
-      "video": "https://www.youtube.com/watch?v=UXF5leB84B0"
+      "video": "https://www.youtube.com/watch?v=UXF5leB84B0",
+      "formato": "horizontal",
+      "duracion": "9:56",
+      "poster": "Edicion/portadas/chem-trend-institucional.webp",
+      "href": "edicion.html#chem-trend-institucional"
     },
     {
+      "id": "camara-brasil-mexico",
       "title": "Testimonio — Cámara Brasil-México",
       "categoria": "Video Institucional",
       "empresa": "Cámara Brasil-México",
       "desc": "Cobertura audiovisual de una reunión de la Cámara Brasil-México, incluyendo grabación y edición de una entrevista testimonial sobre la experiencia del participante.",
       "cover": "",
       "gallery": [],
-      "video": "https://www.youtube.com/watch?v=dxHbHSlNFgI"
+      "video": "https://www.youtube.com/watch?v=dxHbHSlNFgI",
+      "formato": "horizontal",
+      "duracion": "1:03",
+      "poster": "Edicion/portadas/camara-brasil-mexico.webp",
+      "href": "edicion.html#camara-brasil-mexico"
     },
     {
+      "id": "radwell-contenido-comercial",
       "title": "Producción de Contenido Comercial — Radwell",
       "categoria": "Publicidad",
       "empresa": "Radwell",
       "desc": "Pieza audiovisual creada para la comunicación comercial de Radwell, participando en la producción y edición de contenido destinado a medios digitales.",
       "cover": "",
       "gallery": [],
-      "video": "https://www.youtube.com/shorts/PzF51EZPkKM"
+      "video": "https://www.youtube.com/shorts/PzF51EZPkKM",
+      "formato": "vertical",
+      "duracion": "0:19",
+      "poster": "Edicion/portadas/radwell-contenido-comercial.webp",
+      "href": "edicion.html#radwell-contenido-comercial"
     },
     {
+      "id": "radwell-campana",
       "title": "Campaña Audiovisual — Radwell",
       "categoria": "Publicidad",
       "empresa": "Radwell",
       "desc": "Contenido promocional desarrollado para Radwell a partir de material grabado y edición orientada a comunicación de marca.",
       "cover": "",
       "gallery": [],
-      "video": "https://www.youtube.com/shorts/A-EkFDWlGiE"
+      "video": "https://www.youtube.com/shorts/A-EkFDWlGiE",
+      "formato": "vertical",
+      "duracion": "0:37",
+      "poster": "Edicion/portadas/radwell-campana.webp",
+      "href": "edicion.html#radwell-campana"
     },
-
     {
+      "id": "ixt-redes-sociales",
       "title": "Contenido para Redes Sociales — IXT Dental",
       "categoria": "Redes Sociales",
       "empresa": "IXT Dental",
       "desc": "Reel desarrollado como contenido publicitario para IXT Dental, utilizando edición ágil y recursos visuales adaptados al formato de redes sociales.",
       "cover": "",
       "gallery": [],
-      "video": "https://www.youtube.com/shorts/A7hrboFJAeA"
+      "video": "https://www.youtube.com/shorts/A7hrboFJAeA",
+      "formato": "vertical",
+      "duracion": "0:23",
+      "poster": "Edicion/portadas/ixt-redes-sociales.webp",
+      "href": "edicion.html#ixt-redes-sociales"
     },
     {
+      "id": "ixt-publicidad-digital",
       "title": "Publicidad Digital — IXT Dental",
       "categoria": "Redes Sociales",
       "empresa": "IXT Dental",
       "desc": "Pieza audiovisual para redes sociales de IXT Dental enfocada en la promoción de sus servicios mediante edición breve y dinámica.",
       "cover": "",
       "gallery": [],
-      "video": "https://www.youtube.com/shorts/Pt-_Q39hOog"
+      "video": "https://www.youtube.com/shorts/Pt-_Q39hOog",
+      "formato": "vertical",
+      "duracion": "0:27",
+      "poster": "Edicion/portadas/ixt-publicidad-digital.webp",
+      "href": "edicion.html#ixt-publicidad-digital"
     },
     {
+      "id": "radwell-redes-sociales",
       "title": "Contenido Publicitario para Redes — Radwell",
       "categoria": "Redes Sociales",
       "empresa": "Radwell",
       "desc": "Reel desarrollado para la comunicación digital de Radwell, combinando edición audiovisual y recursos visuales orientados a redes sociales.",
       "cover": "",
       "gallery": [],
-      "video": "https://www.youtube.com/shorts/fPJQ9eDst8w"
+      "video": "https://www.youtube.com/shorts/fPJQ9eDst8w",
+      "formato": "vertical",
+      "duracion": "0:30",
+      "poster": "Edicion/portadas/radwell-redes-sociales.webp",
+      "href": "edicion.html#radwell-redes-sociales"
     },
     {
+      "id": "ixt-reel-publicitario",
       "title": "Reel Publicitario — IXT Dental",
       "categoria": "Publicidad",
       "empresa": "IXT Dental",
       "desc": "Contenido promocional para IXT Dental diseñado para redes sociales, combinando edición dinámica, identidad visual y presentación de marca.",
       "cover": "",
       "gallery": [],
-      "video": "https://www.youtube.com/shorts/zO2fW7LjBKI"
+      "video": "https://www.youtube.com/shorts/zO2fW7LjBKI",
+      "formato": "vertical",
+      "duracion": "1:08",
+      "poster": "Edicion/portadas/ixt-reel-publicitario.webp",
+      "href": "edicion.html#ixt-reel-publicitario"
     },
-
     {
+      "id": "gamini-bienvenida",
       "title": "Gamini TV — Segmento de Bienvenida",
       "categoria": "Edición de Video",
       "empresa": "Gamini TV",
       "desc": "Segmento producido para Gamini TV, participando en la grabación y edición del material para construir una presentación clara y dinámica.",
       "cover": "",
       "gallery": [],
-      "video": "https://www.youtube.com/watch?v=MJ56ZH8IRDo"
+      "video": "https://www.youtube.com/watch?v=MJ56ZH8IRDo",
+      "formato": "horizontal",
+      "duracion": "4:01",
+      "poster": "Edicion/portadas/gamini-bienvenida.webp",
+      "href": "edicion.html#gamini-bienvenida"
     },
     {
+      "id": "gamini-palabra-magica",
       "title": "Gamini TV — Palabra Mágica",
       "categoria": "Edición de Video",
       "empresa": "Gamini TV",
       "desc": "Sección audiovisual de Gamini TV grabada y editada para el programa, trabajando montaje, selección de tomas y ritmo narrativo.",
       "cover": "",
       "gallery": [],
-      "video": "https://www.youtube.com/watch?v=RgbCBQeu77w"
+      "video": "https://www.youtube.com/watch?v=RgbCBQeu77w",
+      "formato": "horizontal",
+      "duracion": "4:04",
+      "poster": "Edicion/portadas/gamini-palabra-magica.webp",
+      "href": "edicion.html#gamini-palabra-magica"
     },
     {
+      "id": "gamini-juego-virtual",
       "title": "Gamini TV — Juego Virtual",
       "categoria": "Edición de Video",
       "empresa": "Gamini TV",
       "desc": "Sección de entretenimiento producida para Gamini TV, participando en la grabación y edición para integrar la dinámica del juego dentro del programa.",
       "cover": "",
       "gallery": [],
-      "video": "https://www.youtube.com/watch?v=NQKvhr9KUEQ"
+      "video": "https://www.youtube.com/watch?v=NQKvhr9KUEQ",
+      "formato": "horizontal",
+      "duracion": "1:06",
+      "poster": "Edicion/portadas/gamini-juego-virtual.webp",
+      "href": "edicion.html#gamini-juego-virtual"
     },
     {
+      "id": "somos-uno",
       "title": "Los niños de México le dan la bienvenida al mundo | Somos Uno",
       "categoria": "Edición de Video",
       "empresa": "Somos Uno",
       "desc": "Producción audiovisual inspirada en la Copa Mundial 2026. Participé en la grabación y edición, trabajando el montaje y ritmo narrativo de una pieza enfocada en unión y orgullo cultural.",
       "cover": "Edicion/Cancion mundial/CancionM.png",
       "gallery": [],
-      "video": "https://www.youtube.com/watch?v=Exx6c963T5c"
+      "video": "https://www.youtube.com/watch?v=Exx6c963T5c",
+      "formato": "horizontal",
+      "duracion": "3:21",
+      "poster": "Edicion/portadas/somos-uno.webp",
+      "href": "edicion.html#somos-uno"
     },
-
     {
+      "id": "radwell-animado",
       "title": "Publicidad Animada 2D — Radwell",
       "categoria": "Motion Graphics",
       "empresa": "Radwell",
       "desc": "Pieza publicitaria animada desarrollada para Radwell utilizando recursos gráficos 2D, movimiento y composición orientados a comunicación comercial.",
       "cover": "",
       "gallery": [],
-      "video": "https://www.youtube.com/watch?v=LsX-gLGJ4f0"
+      "video": "https://www.youtube.com/watch?v=LsX-gLGJ4f0",
+      "formato": "horizontal",
+      "duracion": "1:22",
+      "poster": "Edicion/portadas/radwell-animado.webp",
+      "href": "edicion.html#radwell-animado"
     },
     {
+      "id": "mapa-san-juan-del-rio",
       "title": "Mapa Animado — Instituto de San Juan del Río",
       "categoria": "Animación",
       "empresa": "Instituto de San Juan del Río",
       "desc": "Animación geográfica que realiza un recorrido desde una vista global hasta la universidad y posteriormente destaca puntos importantes ubicados alrededor del campus.",
       "cover": "",
       "gallery": [],
-      "video": "https://www.youtube.com/watch?v=B0yalb61CWI"
+      "video": "https://www.youtube.com/watch?v=B0yalb61CWI",
+      "formato": "horizontal",
+      "duracion": "0:12",
+      "poster": "Edicion/portadas/mapa-san-juan-del-rio.webp",
+      "href": "edicion.html#mapa-san-juan-del-rio"
     },
     {
+      "id": "cumpleanos-chem-trend",
       "title": "Video Personalizado de Cumpleaños — Chem Trend",
       "categoria": "Edición de Video",
       "empresa": "Chem Trend",
       "desc": "Edición audiovisual personalizada para celebrar el cumpleaños de un colaborador de Chem Trend, adaptando contenido y elementos visuales para comunicación interna.",
       "cover": "",
       "gallery": [],
-      "video": "https://www.youtube.com/watch?v=wnivOBkH7NM"
+      "video": "https://www.youtube.com/watch?v=wnivOBkH7NM",
+      "formato": "horizontal",
+      "duracion": "0:13",
+      "poster": "Edicion/portadas/cumpleanos-chem-trend.webp",
+      "href": "edicion.html#cumpleanos-chem-trend"
     },
     {
+      "id": "cumpleanos-kluber",
       "title": "Video Personalizado de Cumpleaños — Klüber",
       "categoria": "Edición de Video",
       "empresa": "Klüber",
       "desc": "Pieza audiovisual personalizada desarrollada para el cumpleaños de una colaboradora de Klüber, combinando edición y recursos visuales para comunicación interna.",
       "cover": "",
       "gallery": [],
-      "video": "https://www.youtube.com/watch?v=af0vJVDrz2U"
+      "video": "https://www.youtube.com/watch?v=af0vJVDrz2U",
+      "formato": "horizontal",
+      "duracion": "0:13",
+      "poster": "Edicion/portadas/cumpleanos-kluber.webp",
+      "href": "edicion.html#cumpleanos-kluber"
     },
-
     {
+      "id": "seguros-crmi",
       "title": "Publicidad Seguros — Motion Graphic Comercial",
       "categoria": "Motion Graphics",
       "empresa": "",
@@ -242,71 +318,109 @@
       "gallery": [
         "Edicion/CRMI/Publicidad Seguros.gif"
       ],
-      "video": ""
+      "video": "",
+      "formato": "horizontal",
+      "duracion": "0:10",
+      "poster": "Edicion/portadas/seguros-crmi.webp",
+      "href": "edicion.html#seguros-crmi"
     },
     {
+      "id": "speedway",
       "title": "SPEEDWAY — Motion Design en After Effects",
       "categoria": "Motion Graphics",
       "empresa": "",
       "desc": "Proyecto de motion graphics y edición dinámica creado en After Effects, combinando ritmo, composición tipográfica, efectos visuales y sincronía sonora.",
       "cover": "Edicion/Pista/Pis.png",
       "gallery": [],
-      "video": "Edicion/Pista/pista.mp4"
+      "video": "Edicion/Pista/pista.mp4",
+      "formato": "horizontal",
+      "duracion": "0:10",
+      "poster": "Edicion/portadas/speedway.webp",
+      "href": "edicion.html#speedway"
     },
     {
+      "id": "cinematic-unreal",
       "title": "Cinematic Unreal — Escena 3D en Tiempo Real",
       "categoria": "Cinemáticas",
       "empresa": "",
       "desc": "Corto renderizado en Unreal Engine 5 explorando composición, iluminación dinámica, cámara virtual y postprocesado cinematográfico.",
       "cover": "Edicion/Cinematic/Baile_Zombie.png",
       "gallery": [],
-      "video": "https://youtu.be/pr3wdkvSFkg"
+      "video": "https://youtu.be/pr3wdkvSFkg",
+      "formato": "horizontal",
+      "duracion": "3:07",
+      "poster": "Edicion/portadas/cinematic-unreal.webp",
+      "href": "edicion.html#cinematic-unreal"
     },
     {
+      "id": "cinematicas-unreal",
       "title": "Cinemáticas en Tiempo Real — Unreal Engine",
       "categoria": "Cinemáticas",
       "empresa": "",
       "desc": "Secuencia cinematográfica desarrollada en Unreal Engine 5, combinando render en tiempo real, movimiento de cámara, iluminación dinámica y narrativa visual.",
       "cover": "Edicion/Cinemáticas/CM.png",
       "gallery": [],
-      "video": "https://youtu.be/AfscoKUWi0k"
+      "video": "https://youtu.be/AfscoKUWi0k",
+      "formato": "horizontal",
+      "duracion": "1:05",
+      "poster": "Edicion/portadas/cinematicas-unreal.webp",
+      "href": "edicion.html#cinematicas-unreal"
     },
     {
+      "id": "cinematic-test",
       "title": "Cinematic Test — Escena en Tiempo Real",
       "categoria": "Cinemáticas",
       "empresa": "",
       "desc": "Prueba visual creada en Unreal Engine 5 explorando iluminación, movimiento de cámara, atmósfera ambiental y flujo de trabajo cinematográfico.",
       "cover": "Edicion/Pueblo_Chino/PC.png",
       "gallery": [],
-      "video": "Edicion/Pueblo_Chino/Pueblo_C.mp4"
+      "video": "Edicion/Pueblo_Chino/Pueblo_C.mp4",
+      "formato": "horizontal",
+      "duracion": "0:29",
+      "poster": "Edicion/portadas/cinematic-test.webp",
+      "href": "edicion.html#cinematic-test"
     },
     {
+      "id": "espada-en-la-roca",
       "title": "La Espada en la Roca — Iluminación y Render Final",
       "categoria": "Cinemáticas",
       "empresa": "",
       "desc": "Proyecto centrado en la creación de una atmósfera fantástica mediante iluminación, luces volumétricas, sombras, reflejos, composición y profundidad.",
       "cover": "Edicion/Espada/Espada.png",
       "gallery": [],
-      "video": ""
+      "video": "",
+      "formato": "horizontal",
+      "duracion": "",
+      "poster": "Edicion/portadas/espada-en-la-roca.webp",
+      "href": "edicion.html#espada-en-la-roca"
     },
     {
+      "id": "nuke-composicion-cinematica",
       "title": "Composición Cinemática — Proyecto en Nuke",
       "categoria": "Composición / VFX",
       "empresa": "",
       "desc": "Proyecto realizado en Nuke enfocado en composición de planos, corrección de color, profundidad y efectos visuales integrados.",
       "cover": "Edicion/Paris/Nave.png",
       "gallery": [],
-      "video": "Edicion/Paris/Paris_Nave.mp4"
+      "video": "Edicion/Paris/Paris_Nave.mp4",
+      "formato": "horizontal",
+      "duracion": "0:10",
+      "poster": "Edicion/portadas/nuke-composicion-cinematica.webp",
+      "href": "edicion.html#nuke-composicion-cinematica"
     },
     {
+      "id": "nuke-composicion-avanzada",
       "title": "Composición Avanzada — Proyecto en Nuke",
       "categoria": "Composición / VFX",
       "empresa": "",
       "desc": "Ejercicio de composición digital desarrollado en Nuke aplicando tracking, keying, corrección de color y retoque por capas.",
       "cover": "Edicion/Nave/NV.png",
       "gallery": [],
-      "video": "Edicion/Nave/NAV.mp4"
+      "video": "Edicion/Nave/NAV.mp4",
+      "formato": "horizontal",
+      "duracion": "0:10",
+      "poster": "Edicion/portadas/nuke-composicion-avanzada.webp",
+      "href": "edicion.html#nuke-composicion-avanzada"
     }
   ]
 }
-
