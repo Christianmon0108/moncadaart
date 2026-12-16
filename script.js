@@ -95,34 +95,38 @@
     return copy;
   }
 
-  /* Recorre la lista completa antes de repetir: cada hora toca el siguiente */
-  const turno = (lista, bucket, semilla) =>
-    lista.length ? seededShuffle(lista, semilla)[bucket % lista.length] : null;
+  /* Turnos: cada lista se baraja una sola vez y avanza un lugar por turno, así todos
+     sus trabajos salen antes de repetir. Si el que toca ya está en pantalla, pasa el siguiente. */
+  function turno(lista, n, usados) {
+    for (let k = 0; k < lista.length; k++) {
+      const p = lista[(n + k) % lista.length];
+      if (!usados.has(p)) { usados.add(p); return p; }
+    }
+    return null;
+  }
 
   function selectProjects(grupos, bucket) {
     const todos = grupos.flat();
     const usados = new Set();
-    const tomar = p => { if (p) usados.add(p); return p; };
-    const libres = lista => lista.filter(p => !usados.has(p) && !p.vertical);
-
+    const horizontales = todos.filter(p => !p.vertical);
     const candidatos = PRINCIPALES.map(h => todos.find(p => p.href === h)).filter(Boolean);
-    const principal = tomar(candidatos[bucket % candidatos.length] || libres(todos)[0]);
-    const alto = tomar(turno(todos.filter(p => p.vertical), bucket, 7919));
 
-    /* Uno por cada área que falte; los lugares libres van al área con menos presencia */
+    const principal = turno(candidatos.length ? candidatos : horizontales, bucket, usados);
+    const alto = turno(seededShuffle(todos.filter(p => p.vertical), 7919), bucket, usados);
+
+    /* Las compactas se reparten entre las áreas por orden. El turno de cada área cuenta sus
+       propias apariciones, no las horas: ninguna queda saltándose siempre los mismos trabajos. */
+    const areas = grupos
+      .map((g, i) => seededShuffle(g.filter(p => !p.vertical), 104729 * (i + 1)))
+      .filter(g => g.length);
     const compactas = [];
-    grupos.forEach((g, i) => {
-      if (g.some(p => usados.has(p))) return;
-      const p = tomar(turno(libres(g), bucket, 104729 * (i + 1)));
+    for (let k = 0; k < COMPACTAS && areas.length; k++) {
+      const n = bucket * COMPACTAS + k;
+      const p = turno(areas[n % areas.length], Math.floor(n / areas.length), usados)
+        || turno(horizontales, n, usados);
       if (p) compactas.push(p);
-    });
-    while (compactas.length < COMPACTAS) {
-      const g = grupos.filter(g => libres(g).length)
-        .sort((a, b) => a.filter(p => usados.has(p)).length - b.filter(p => usados.has(p)).length)[0];
-      if (!g) break;
-      compactas.push(tomar(turno(libres(g), bucket, 99991)));
     }
-    return { principal, alto, compactas: seededShuffle(compactas, bucket).slice(0, COMPACTAS) };
+    return { principal, alto, compactas: seededShuffle(compactas, bucket) };
   }
 
   /* La hora elegida al llegar se mantiene mientras siga la visita */
