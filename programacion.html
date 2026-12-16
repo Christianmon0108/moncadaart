@@ -5021,6 +5021,10 @@
             ? data.projects.map(
                 project => ({
 
+                  id:
+                    project.id ||
+                    "",
+
                   title:
                     project.title ||
                     "Proyecto",
@@ -5064,6 +5068,18 @@
 
 
         applyFilter();
+
+
+        /* Enlace directo: programacion.html#tus-notas abre esa ficha */
+
+        openProject(
+          projects.find(
+            project =>
+              project.id &&
+              location.hash ===
+              `#${project.id}`
+          )
+        );
 
       }
 
