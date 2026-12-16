@@ -15,7 +15,7 @@
   const AREAS = [
     { dir: 'Modelado', page: '3d.html', label: 'Modelado 3D', accion: 'Ver la ficha' },
     { dir: 'Programacion', page: 'programacion.html', label: 'Programación', accion: 'Ver la ficha' },
-    { dir: 'Edicion', page: 'edicion.html', label: 'Edición', accion: 'Ver el video' },
+    { dir: 'Edicion', page: 'edicion.html', label: 'Edición' },
     { dir: 'Marca', page: 'marca.html', label: 'Marca de ropa', accion: 'Ver la ficha' },
     { dir: 'IA', page: 'ia.html', label: 'IA', accion: 'Ver la ficha' },
     { dir: 'Juegos', page: 'juegos.html', label: 'Juegos', accion: 'Jugar' }
@@ -65,12 +65,19 @@
           desc: p.desc || '',
           img: p.poster || p.cover || '',
           vertical: p.formato === 'vertical',
+          accion: area.accion || accion(p),
           ...AJUSTES[href]
         };
       });
     } catch {
       return [];
     }
+  }
+
+  /* El botón dice lo que abre la ficha: no todas las de Edición tienen video */
+  function accion(p) {
+    if (p.video) return 'Ver el video';
+    return (p.gallery || []).some(g => /\.gif$/i.test(g)) ? 'Ver la animación' : 'Ver la imagen';
   }
 
   /* ---------- Rotación ---------- */
@@ -166,7 +173,7 @@
     const datos = el('span', 'datos');
     datos.append(el('small', '', p.area.label), el('strong', '', titulo));
     if (clase) datos.append(el('span', 'que', p.desc));
-    const em = el('em', '', `${p.area.accion} `);
+    const em = el('em', '', `${p.accion} `);
     const flecha = el('i', '', '→');
     flecha.setAttribute('aria-hidden', 'true');
     em.append(flecha);
