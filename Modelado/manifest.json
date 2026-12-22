@@ -27,6 +27,19 @@
       }
     },
     {
+      "title": "Santuario de los Cielos",
+      "cover": "Modelado/santuario-de-los-cielos/img/hero-s.webp",
+      "desc": "Un templo mesoamericano sobre una isla flotante, con cascadas, un portal turquesa y Quetzalcóatl.",
+      "href": "Modelado/santuario-de-los-cielos/",
+      "links": [],
+      "gallery": [],
+      "comparador": {
+        "arcilla": "Modelado/santuario-de-los-cielos/img/clay.webp",
+        "final": "Modelado/santuario-de-los-cielos/img/hero.webp",
+        "texto": "Antes del oro y el turquesa, todo es piedra gris. Desliza para ver cómo el santuario se llena de agua, vegetación y luz."
+      }
+    },
+    {
       "title": "Fantasy Guitar House",
       "cover": "Modelado/fantasy-guitar-house/img/puerta-noche-s.webp",
       "desc": "Una guitarra abandonada que se volvió hogar, con una abeja en el balcón.",
