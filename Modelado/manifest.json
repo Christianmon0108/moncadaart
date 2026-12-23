@@ -40,6 +40,19 @@
       }
     },
     {
+      "title": "Automotive Workshop",
+      "cover": "Modelado/automotive-workshop/img/cover-s.webp",
+      "desc": "Un taller automotriz con diez máquinas animadas y 32 accesorios, de día y de noche.",
+      "href": "Modelado/automotive-workshop/",
+      "links": [],
+      "gallery": [],
+      "comparador": {
+        "arcilla": "Modelado/automotive-workshop/img/clay.webp",
+        "final": "Modelado/automotive-workshop/img/cover.webp",
+        "texto": "Antes del esmalte rojo, todo es arcilla. Desliza para ver cómo el taller se llena de metal, concreto y luz."
+      }
+    },
+    {
       "title": "Fantasy Guitar House",
       "cover": "Modelado/fantasy-guitar-house/img/puerta-noche-s.webp",
       "desc": "Una guitarra abandonada que se volvió hogar, con una abeja en el balcón.",
