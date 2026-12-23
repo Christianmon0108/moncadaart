@@ -34,13 +34,15 @@
     'edicion.html#espada-en-la-roca',
     'Modelado/z-01/',
     'edicion.html#somos-uno',
-    'Modelado/santuario-de-los-cielos/'
+    'Modelado/santuario-de-los-cielos/',
+    'Modelado/automotive-workshop/'
   ];
 
   /* Detalles que el manifiesto no trae: imagen grande, encuadre o nombre corto */
   const AJUSTES = {
     'Modelado/fantasy-windmill/': { grande: 'Modelado/fantasy-windmill/img/hero-golden-hour.webp' },
     'Modelado/santuario-de-los-cielos/': { grande: 'Modelado/santuario-de-los-cielos/img/hero.webp' },
+    'Modelado/automotive-workshop/': { grande: 'Modelado/automotive-workshop/img/cover.webp' },
     'Modelado/fantasy-guitar-house/': { grande: 'Modelado/fantasy-guitar-house/img/portada-atardecer.webp', encuadre: '50% 82%' },
     'edicion.html#somos-uno': { title: 'Somos Uno' },
     'edicion.html#nuke-composicion-cinematica': { title: 'Una nave en París' },
